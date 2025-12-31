@@ -1,0 +1,217 @@
+Month,Year,State,District,Crop,Season,Area_Acres,Rainfall_mm,Temperature_C,Fertilizer_Used_kg,Pesticide_Used_kg,Yield_Tonnes,Market_Price_per_Tonne,Total_Revenue,Farmer_Income,Weather_Impact
+Jan,2023,Punjab,District B,Rice,Kharif,18,104,32,34,11,32.87,4257,139927.59,129990.59,Moderate
+Jan,2023,Madhya Pradesh,District A,Maize,Kharif,36,40,31,186,1,37.15,2025,75228.75,59277.75,Bad
+Jan,2023,Bihar,District C,Cotton,Kharif,41,63,28,62,19,76.68,2798,214550.64,200193.64,Bad
+Jan,2023,Bihar,District C,Rice,Rabi,23,175,36,96,12,25.37,1797,45589.89,26542.89,Good
+Jan,2023,Madhya Pradesh,District C,Sugarcane,Kharif,39,256,28,173,4,93.85,1531,143684.35,133583.35,Good
+Jan,2023,Punjab,District A,Maize,Zaid,10,157,18,190,11,13.54,4535,61403.899999999994,46012.899999999994,Good
+Jan,2023,Punjab,District A,Wheat,Zaid,5,142,32,41,2,5.42,1961,10628.619999999999,4096.619999999999,Moderate
+Jan,2023,Bihar,District A,Sugarcane,Rabi,33,210,24,69,5,42.0,4326,181692.0,169845.0,Good
+Jan,2023,Maharashtra,District C,Cotton,Kharif,16,62,20,135,4,15.45,4609,71209.05,63931.05,Bad
+Feb,2023,Madhya Pradesh,District C,Maize,Rabi,12,177,24,61,5,15.17,4621,70100.56999999999,51438.56999999999,Good
+Feb,2023,Uttar Pradesh,District A,Maize,Rabi,14,72,19,152,16,27.04,3579,96776.16,82774.16,Moderate
+Feb,2023,Uttar Pradesh,District C,Wheat,Kharif,35,257,24,139,3,64.68,4227,273402.36000000004,258764.36000000004,Good
+Feb,2023,Punjab,District C,Rice,Zaid,40,100,32,24,7,74.63,4278,319267.13999999996,301128.13999999996,Moderate
+Feb,2023,Maharashtra,District B,Maize,Kharif,14,264,24,69,1,15.28,4496,68698.87999999999,54836.87999999999,Good
+Feb,2023,Punjab,District A,Sugarcane,Rabi,21,193,35,172,15,49.95,3159,157792.05000000002,139893.05000000002,Good
+Feb,2023,Bihar,District B,Wheat,Zaid,42,189,17,194,14,96.14,4504,433014.56,415096.56,Good
+Feb,2023,Punjab,District A,Wheat,Kharif,25,172,27,66,12,55.73,2432,135535.36,124833.35999999999,Good
+Feb,2023,Uttar Pradesh,District A,Cotton,Zaid,33,125,24,57,20,60.18,4986,300057.48,294174.48,Moderate
+Mar,2023,Punjab,District A,Cotton,Rabi,9,64,35,115,19,10.85,2080,22568.0,9959.0,Bad
+Mar,2023,Madhya Pradesh,District C,Sugarcane,Zaid,31,133,29,101,6,57.66,3857,222394.62,210479.62,Moderate
+Mar,2023,Bihar,District B,Cotton,Kharif,45,274,22,100,2,83.22,1643,136730.46,129697.45999999999,Good
+Mar,2023,Punjab,District B,Wheat,Zaid,33,145,23,170,9,69.15,2682,185460.30000000002,179404.30000000002,Moderate
+Mar,2023,Madhya Pradesh,District B,Sugarcane,Zaid,37,220,32,70,7,57.47,2169,124652.43,108656.43,Good
+Mar,2023,Madhya Pradesh,District C,Maize,Rabi,11,173,34,137,14,19.06,4184,79747.04,61444.03999999999,Good
+Mar,2023,Maharashtra,District A,Cotton,Zaid,47,80,39,191,7,102.91,4531,466285.20999999996,455404.20999999996,Moderate
+Mar,2023,Punjab,District C,Cotton,Rabi,17,291,35,182,8,20.2,3273,66114.59999999999,52540.59999999999,Good
+Mar,2023,Bihar,District A,Cotton,Zaid,29,260,20,173,7,66.73,3269,218140.37000000002,209503.37000000002,Good
+Apr,2023,Maharashtra,District C,Maize,Rabi,42,146,24,48,12,61.8,2217,137010.6,130889.6,Moderate
+Apr,2023,Maharashtra,District A,Cotton,Zaid,18,207,40,124,11,30.5,2145,65422.5,53838.5,Good
+Apr,2023,Bihar,District C,Rice,Zaid,8,217,16,184,8,14.27,2310,32963.7,22929.699999999997,Good
+Apr,2023,Uttar Pradesh,District C,Sugarcane,Rabi,15,107,15,111,17,14.68,4125,60555.0,45235.0,Moderate
+Apr,2023,Madhya Pradesh,District A,Rice,Zaid,50,278,20,60,20,122.14,2064,252096.96,237593.96,Good
+Apr,2023,Punjab,District B,Wheat,Zaid,33,152,23,85,5,60.5,2658,160809.0,152638.0,Good
+Apr,2023,Uttar Pradesh,District B,Maize,Kharif,46,196,20,58,6,38.96,1804,70283.84,59849.84,Good
+Apr,2023,Punjab,District A,Rice,Rabi,9,255,24,104,6,16.97,3892,66047.23999999999,57321.23999999999,Good
+Apr,2023,Madhya Pradesh,District B,Sugarcane,Zaid,31,35,34,67,12,38.93,2759,107407.87,101324.87,Bad
+May,2023,Madhya Pradesh,District C,Rice,Kharif,38,57,20,66,19,49.13,4903,240884.39,223420.39,Bad
+May,2023,Uttar Pradesh,District C,Wheat,Zaid,30,198,35,166,10,54.11,1714,92744.54,76578.54,Good
+May,2023,Maharashtra,District C,Sugarcane,Zaid,22,107,16,59,1,47.59,4169,198402.71000000002,184922.71000000002,Moderate
+May,2023,Punjab,District C,Rice,Kharif,27,175,38,175,7,44.07,2252,99245.64,90936.64,Good
+May,2023,Maharashtra,District A,Wheat,Zaid,41,121,27,21,7,44.85,4238,190074.30000000002,180599.30000000002,Moderate
+May,2023,Maharashtra,District C,Wheat,Kharif,21,216,19,104,19,44.22,4599,203367.78,195103.78,Good
+May,2023,Bihar,District C,Sugarcane,Kharif,49,212,17,167,11,68.6,2676,183573.59999999998,176030.59999999998,Good
+May,2023,Madhya Pradesh,District A,Wheat,Zaid,26,55,38,131,5,64.01,4781,306031.81,299941.81,Bad
+May,2023,Maharashtra,District C,Cotton,Rabi,33,115,35,53,4,44.27,2488,110143.76000000001,101406.76000000001,Moderate
+Jun,2023,Uttar Pradesh,District A,Maize,Rabi,13,105,32,106,2,30.53,2252,68753.56,61574.56,Moderate
+Jun,2023,Madhya Pradesh,District B,Cotton,Zaid,24,57,38,39,19,20.52,3261,66915.72,47064.72,Bad
+Jun,2023,Uttar Pradesh,District A,Cotton,Zaid,43,210,26,166,17,92.91,3562,330945.42,313687.42,Good
+Jun,2023,Uttar Pradesh,District C,Rice,Zaid,48,62,16,62,20,56.99,4556,259646.44,253246.44,Bad
+Jun,2023,Bihar,District B,Cotton,Rabi,9,129,32,184,8,9.1,4329,39393.9,33826.9,Moderate
+Jun,2023,Madhya Pradesh,District C,Maize,Kharif,10,237,15,158,1,8.89,4000,35560.0,18325.0,Good
+Jun,2023,Uttar Pradesh,District A,Sugarcane,Kharif,28,192,19,127,15,37.11,3195,118566.45,112878.45,Good
+Jun,2023,Maharashtra,District C,Rice,Rabi,37,62,20,182,18,42.6,4526,192807.6,176614.6,Bad
+Jun,2023,Punjab,District B,Sugarcane,Rabi,26,86,16,163,17,56.01,2124,118965.23999999999,110322.23999999999,Moderate
+Jul,2023,Bihar,District B,Sugarcane,Kharif,41,31,16,21,9,86.01,2064,177524.64,160866.64,Bad
+Jul,2023,Uttar Pradesh,District B,Cotton,Zaid,34,157,26,165,15,48.27,4685,226144.95,209258.95,Good
+Jul,2023,Uttar Pradesh,District A,Cotton,Rabi,5,39,32,91,8,8.54,4093,34954.219999999994,24543.219999999994,Bad
+Jul,2023,Bihar,District A,Sugarcane,Zaid,47,255,39,38,6,105.7,3581,378511.7,365168.7,Good
+Jul,2023,Punjab,District A,Maize,Rabi,12,297,33,137,18,29.33,1641,48130.53,40925.53,Good
+Jul,2023,Bihar,District C,Rice,Kharif,14,66,17,71,11,29.02,2919,84709.38,73176.38,Bad
+Jul,2023,Bihar,District A,Wheat,Kharif,45,218,24,108,17,46.71,2574,120231.54000000001,102051.54000000001,Good
+Jul,2023,Uttar Pradesh,District A,Maize,Kharif,34,165,18,180,2,71.16,1891,134563.56,119896.56,Good
+Jul,2023,Uttar Pradesh,District A,Cotton,Kharif,28,196,18,73,18,58.13,3166,184039.58000000002,170137.58000000002,Good
+Aug,2023,Madhya Pradesh,District A,Wheat,Kharif,35,225,26,188,19,49.48,3387,167588.75999999998,156156.75999999998,Good
+Aug,2023,Punjab,District A,Wheat,Kharif,23,175,19,167,16,19.84,2436,48330.24,34003.24,Good
+Aug,2023,Maharashtra,District B,Rice,Zaid,20,22,26,189,7,46.08,3773,173859.84,154514.84,Bad
+Aug,2023,Maharashtra,District C,Cotton,Kharif,44,103,33,123,6,73.17,4003,292899.51,281160.51,Moderate
+Aug,2023,Punjab,District A,Sugarcane,Rabi,30,227,37,29,2,71.4,1506,107528.40000000001,91310.40000000001,Good
+Aug,2023,Uttar Pradesh,District B,Maize,Kharif,24,212,33,89,20,44.84,4737,212407.08000000002,200142.08000000002,Good
+Aug,2023,Punjab,District C,Sugarcane,Kharif,12,83,16,95,3,12.52,4548,56940.96,48123.96,Moderate
+Aug,2023,Punjab,District B,Cotton,Zaid,33,235,38,48,6,53.68,2264,121531.52,108907.52,Good
+Aug,2023,Punjab,District A,Cotton,Kharif,18,28,38,110,11,38.24,3136,119920.64,107511.64,Bad
+Sep,2023,Punjab,District C,Rice,Kharif,18,104,25,198,4,34.93,2458,85857.94,73348.94,Moderate
+Sep,2023,Punjab,District C,Wheat,Rabi,33,57,25,135,13,78.79,2084,164198.36000000002,155442.36000000002,Bad
+Sep,2023,Punjab,District A,Rice,Rabi,50,126,19,83,13,84.67,2338,197958.46,192855.46,Moderate
+Sep,2023,Madhya Pradesh,District A,Cotton,Kharif,46,205,22,48,9,89.65,2426,217490.90000000002,211273.90000000002,Good
+Sep,2023,Bihar,District B,Sugarcane,Kharif,22,253,25,181,3,26.94,3478,93697.32,88190.32,Good
+Sep,2023,Maharashtra,District B,Wheat,Rabi,35,211,37,23,3,33.97,4004,136015.88,127606.88,Good
+Sep,2023,Uttar Pradesh,District A,Cotton,Rabi,38,44,39,196,6,84.91,3410,289543.1,276244.1,Bad
+Sep,2023,Uttar Pradesh,District A,Maize,Rabi,38,106,18,22,7,45.33,3195,144829.35,135094.35,Moderate
+Sep,2023,Uttar Pradesh,District A,Maize,Kharif,6,99,38,152,7,5.67,3636,20616.12,1225.119999999999,Moderate
+Oct,2023,Bihar,District C,Sugarcane,Kharif,23,62,26,121,14,35.9,1855,66594.5,56786.5,Bad
+Oct,2023,Bihar,District C,Cotton,Rabi,26,22,19,64,10,61.13,2516,153803.08000000002,145363.08000000002,Bad
+Oct,2023,Punjab,District B,Rice,Zaid,10,214,36,32,18,13.6,3262,44363.2,30870.199999999997,Good
+Oct,2023,Maharashtra,District C,Rice,Rabi,31,174,23,134,12,57.16,2058,117635.28,110249.28,Good
+Oct,2023,Madhya Pradesh,District C,Sugarcane,Zaid,18,99,33,58,12,23.91,4451,106423.41,90835.41,Moderate
+Oct,2023,Madhya Pradesh,District A,Sugarcane,Zaid,25,195,19,138,13,49.81,3187,158744.47,150838.47,Good
+Oct,2023,Punjab,District A,Maize,Rabi,6,121,18,94,14,8.35,3197,26694.949999999997,15200.949999999997,Moderate
+Oct,2023,Uttar Pradesh,District C,Wheat,Zaid,10,85,27,109,3,21.88,2306,50455.28,33399.28,Moderate
+Oct,2023,Punjab,District B,Rice,Zaid,40,247,31,57,6,47.72,3955,188732.6,172554.6,Good
+Nov,2023,Madhya Pradesh,District C,Maize,Zaid,35,104,32,141,11,71.78,3776,271041.28,258665.28000000003,Moderate
+Nov,2023,Bihar,District B,Wheat,Kharif,22,272,24,35,12,41.34,4742,196034.28000000003,188087.28000000003,Good
+Nov,2023,Madhya Pradesh,District B,Rice,Kharif,18,284,15,101,16,34.06,1649,56164.94,50147.94,Good
+Nov,2023,Maharashtra,District A,Wheat,Kharif,24,106,30,105,9,50.74,1912,97014.88,79162.88,Moderate
+Nov,2023,Madhya Pradesh,District B,Maize,Kharif,31,37,23,48,6,77.4,2185,169119.0,151448.0,Bad
+Nov,2023,Uttar Pradesh,District B,Cotton,Zaid,14,195,33,153,14,30.82,4486,138258.52,130098.51999999999,Good
+Nov,2023,Punjab,District C,Sugarcane,Rabi,20,164,35,48,7,45.4,4098,186049.19999999998,178260.19999999998,Good
+Nov,2023,Madhya Pradesh,District C,Maize,Rabi,48,173,25,162,9,65.98,3059,201832.82,188100.82,Good
+Nov,2023,Punjab,District B,Cotton,Rabi,50,121,19,34,3,68.59,3170,217430.30000000002,209192.30000000002,Moderate
+Dec,2023,Maharashtra,District A,Maize,Kharif,42,184,27,155,11,84.94,4542,385797.48,376090.48,Good
+Dec,2023,Uttar Pradesh,District A,Sugarcane,Rabi,8,107,26,124,12,12.53,4705,58953.649999999994,49518.649999999994,Moderate
+Dec,2023,Bihar,District C,Maize,Zaid,19,233,39,174,17,38.1,3298,125653.8,112438.8,Good
+Dec,2023,Madhya Pradesh,District B,Wheat,Rabi,8,30,32,129,10,9.88,3347,33068.36,15394.36,Bad
+Dec,2023,Punjab,District C,Cotton,Rabi,46,104,22,135,12,40.43,4050,163741.5,152080.5,Moderate
+Dec,2023,Madhya Pradesh,District C,Rice,Zaid,15,273,16,145,2,17.17,3357,57639.69,48014.69,Good
+Dec,2023,Punjab,District C,Wheat,Rabi,46,119,16,121,14,41.2,3383,139379.6,131976.6,Moderate
+Dec,2023,Madhya Pradesh,District B,Sugarcane,Zaid,43,299,35,94,12,58.68,3486,204558.48,188254.48,Good
+Dec,2023,Uttar Pradesh,District B,Maize,Kharif,10,68,25,163,6,17.17,3140,53913.8,42554.8,Bad
+Jan,2024,Uttar Pradesh,District B,Maize,Kharif,15,135,38,120,15,29.67,4949,146836.83000000002,141120.83000000002,Moderate
+Jan,2024,Uttar Pradesh,District C,Maize,Rabi,16,178,18,122,19,38.49,2516,96840.84000000001,86514.84000000001,Good
+Jan,2024,Uttar Pradesh,District C,Rice,Kharif,12,51,23,95,3,18.65,2432,45356.799999999996,27341.799999999996,Bad
+Jan,2024,Uttar Pradesh,District A,Wheat,Kharif,39,41,27,199,15,80.02,4703,376334.06,366525.06,Bad
+Jan,2024,Maharashtra,District C,Cotton,Zaid,12,34,19,177,7,27.41,2935,80448.35,64405.350000000006,Bad
+Jan,2024,Uttar Pradesh,District C,Wheat,Kharif,41,151,26,110,9,61.74,4287,264679.38,256195.38,Good
+Jan,2024,Maharashtra,District B,Rice,Rabi,21,277,33,152,18,21.43,4542,97335.06,91709.06,Good
+Jan,2024,Uttar Pradesh,District A,Sugarcane,Rabi,49,229,26,168,13,86.41,4103,354540.23,347348.23,Good
+Jan,2024,Maharashtra,District C,Maize,Zaid,16,167,37,96,4,20.66,3638,75161.08,61812.08,Good
+Feb,2024,Punjab,District A,Cotton,Rabi,14,173,30,130,9,14.88,2797,41619.36,27041.36,Good
+Feb,2024,Madhya Pradesh,District B,Cotton,Zaid,32,169,25,171,14,43.82,3152,138120.64,128363.64000000001,Good
+Feb,2024,Madhya Pradesh,District B,Maize,Kharif,24,213,39,190,20,27.31,2437,66554.47,57178.47,Good
+Feb,2024,Punjab,District A,Maize,Kharif,24,38,29,50,6,46.57,1520,70786.4,59948.399999999994,Bad
+Feb,2024,Maharashtra,District A,Sugarcane,Kharif,22,179,29,190,2,41.25,4095,168918.75,151650.75,Good
+Feb,2024,Bihar,District B,Sugarcane,Zaid,18,256,39,58,14,15.48,4476,69288.48,51902.479999999996,Good
+Feb,2024,Uttar Pradesh,District B,Sugarcane,Zaid,8,248,38,88,9,16.82,2835,47684.700000000004,36635.700000000004,Good
+Feb,2024,Bihar,District C,Sugarcane,Kharif,47,103,25,80,10,95.48,4159,397101.32,390785.32,Moderate
+Feb,2024,Bihar,District A,Maize,Zaid,9,32,23,132,15,19.91,2134,42487.94,30765.940000000002,Bad
+Mar,2024,Punjab,District B,Rice,Zaid,34,265,23,149,10,45.29,4750,215127.5,204155.5,Good
+Mar,2024,Uttar Pradesh,District A,Sugarcane,Kharif,25,46,22,191,12,29.54,3620,106934.8,99787.8,Bad
+Mar,2024,Uttar Pradesh,District B,Maize,Zaid,16,119,15,55,3,19.09,2986,57002.74,43248.74,Moderate
+Mar,2024,Punjab,District B,Sugarcane,Rabi,15,290,22,196,7,31.02,2328,72214.56,55781.56,Good
+Mar,2024,Uttar Pradesh,District B,Rice,Rabi,39,202,20,102,4,82.07,4417,362503.18999999994,352886.18999999994,Good
+Mar,2024,Bihar,District B,Wheat,Kharif,36,152,19,58,14,56.8,3639,206695.19999999998,192563.19999999998,Good
+Mar,2024,Maharashtra,District B,Wheat,Zaid,43,63,31,192,14,72.7,3072,223334.40000000002,205792.40000000002,Bad
+Mar,2024,Punjab,District C,Rice,Rabi,41,228,30,122,20,87.85,3403,298953.55,283636.55,Good
+Mar,2024,Bihar,District A,Maize,Kharif,16,139,24,126,14,27.54,4992,137479.68,131394.68,Moderate
+Apr,2024,Bihar,District A,Rice,Zaid,15,61,28,105,9,17.82,4412,78621.84,72433.84,Bad
+Apr,2024,Bihar,District B,Wheat,Zaid,20,209,22,81,6,46.35,3684,170753.4,156713.4,Good
+Apr,2024,Bihar,District A,Rice,Kharif,43,174,23,94,11,103.26,4206,434311.56,424948.56,Good
+Apr,2024,Uttar Pradesh,District C,Maize,Zaid,47,203,29,102,1,69.86,2284,159560.24,148437.24,Good
+Apr,2024,Uttar Pradesh,District A,Cotton,Kharif,40,254,39,110,4,83.84,1655,138755.2,124988.20000000001,Good
+Apr,2024,Maharashtra,District A,Sugarcane,Kharif,5,100,19,128,8,8.91,1780,15859.800000000001,10233.800000000001,Moderate
+Apr,2024,Madhya Pradesh,District A,Sugarcane,Kharif,18,111,36,53,5,23.25,4150,96487.5,85181.5,Moderate
+Apr,2024,Uttar Pradesh,District C,Wheat,Kharif,47,268,23,101,17,104.4,1945,203058.0,197652.0,Good
+Apr,2024,Punjab,District A,Wheat,Kharif,44,175,28,66,6,41.12,4416,181585.91999999998,163940.91999999998,Good
+May,2024,Madhya Pradesh,District B,Sugarcane,Zaid,12,210,27,83,3,29.83,3430,102316.9,86725.9,Good
+May,2024,Maharashtra,District A,Maize,Zaid,7,49,19,78,10,11.53,3407,39282.71,33880.71,Bad
+May,2024,Madhya Pradesh,District C,Sugarcane,Zaid,5,150,30,121,16,8.29,1985,16455.649999999998,8354.649999999998,Moderate
+May,2024,Maharashtra,District C,Maize,Rabi,21,148,29,121,14,38.12,1873,71398.76,64923.759999999995,Moderate
+May,2024,Bihar,District C,Rice,Kharif,27,198,21,199,7,43.58,2283,99493.14,90144.14,Good
+May,2024,Madhya Pradesh,District B,Wheat,Zaid,21,292,38,88,7,29.96,4637,138924.52,123636.51999999999,Good
+May,2024,Bihar,District C,Wheat,Kharif,24,52,40,63,10,31.86,2858,91055.88,79143.88,Bad
+May,2024,Maharashtra,District A,Rice,Kharif,15,53,40,76,12,13.14,3122,41023.08,25023.08,Bad
+May,2024,Uttar Pradesh,District C,Maize,Kharif,17,219,37,59,5,42.23,3353,141597.19,122027.19,Good
+Jun,2024,Maharashtra,District C,Wheat,Kharif,16,144,25,173,2,29.54,4848,143209.91999999998,129232.91999999998,Moderate
+Jun,2024,Uttar Pradesh,District C,Sugarcane,Kharif,11,245,25,96,18,16.33,2489,40645.369999999995,22281.369999999995,Good
+Jun,2024,Punjab,District B,Cotton,Rabi,11,204,33,136,6,10.79,4440,47907.6,42407.6,Good
+Jun,2024,Uttar Pradesh,District C,Rice,Kharif,46,229,38,46,15,89.41,1750,156467.5,142030.5,Good
+Jun,2024,Maharashtra,District B,Cotton,Kharif,38,206,19,133,1,88.4,4237,374550.80000000005,363029.80000000005,Good
+Jun,2024,Punjab,District C,Wheat,Rabi,16,239,28,169,15,28.35,1789,50718.15,40059.15,Good
+Jun,2024,Punjab,District C,Sugarcane,Kharif,15,103,31,169,8,25.47,4844,123376.68,110928.68,Moderate
+Jun,2024,Uttar Pradesh,District B,Wheat,Rabi,22,152,25,136,10,37.85,4856,183799.6,178516.6,Good
+Jun,2024,Madhya Pradesh,District C,Wheat,Kharif,25,193,26,131,11,50.01,4723,236197.22999999998,218809.22999999998,Good
+Jul,2024,Bihar,District C,Wheat,Zaid,25,98,18,164,15,24.8,2572,63785.6,55834.6,Moderate
+Jul,2024,Maharashtra,District C,Wheat,Zaid,35,211,36,199,1,55.07,4567,251504.69,243189.69,Good
+Jul,2024,Uttar Pradesh,District A,Rice,Rabi,6,56,36,75,4,7.2,1941,13975.2,-2150.7999999999993,Bad
+Jul,2024,Maharashtra,District C,Wheat,Rabi,42,297,16,142,3,89.18,3426,305530.68000000005,293628.68000000005,Good
+Jul,2024,Madhya Pradesh,District B,Rice,Kharif,46,141,22,97,1,57.28,2615,149787.2,137107.2,Moderate
+Jul,2024,Maharashtra,District A,Cotton,Rabi,37,148,27,165,2,32.8,3076,100892.79999999999,84954.79999999999,Moderate
+Jul,2024,Maharashtra,District B,Maize,Rabi,22,204,30,43,19,30.49,2586,78847.14,71521.14,Good
+Jul,2024,Madhya Pradesh,District C,Rice,Zaid,26,147,28,37,16,64.18,4085,262175.30000000005,253871.30000000005,Moderate
+Jul,2024,Bihar,District A,Cotton,Rabi,6,140,18,47,15,11.57,4737,54807.090000000004,40663.090000000004,Moderate
+Aug,2024,Bihar,District B,Maize,Rabi,46,281,15,188,2,108.2,1741,188376.2,169580.2,Good
+Aug,2024,Maharashtra,District A,Rice,Rabi,34,31,20,60,16,69.64,4082,284270.48,275863.48,Bad
+Aug,2024,Punjab,District A,Cotton,Zaid,6,88,19,35,3,11.29,1967,22207.429999999997,8881.429999999997,Moderate
+Aug,2024,Punjab,District C,Maize,Zaid,29,182,29,32,5,46.18,1864,86079.52,70862.52,Good
+Aug,2024,Madhya Pradesh,District C,Maize,Kharif,10,61,38,131,17,17.37,4867,84539.79000000001,72540.79000000001,Bad
+Aug,2024,Madhya Pradesh,District B,Cotton,Rabi,41,131,24,89,7,38.68,3639,140756.52,135196.52,Moderate
+Aug,2024,Bihar,District A,Maize,Zaid,18,26,22,155,3,26.85,4044,108581.40000000001,96955.40000000001,Bad
+Aug,2024,Punjab,District A,Cotton,Kharif,45,168,37,169,8,86.08,4524,389425.92,373188.92,Good
+Aug,2024,Uttar Pradesh,District B,Cotton,Rabi,35,276,31,165,6,33.03,3753,123961.59000000001,117747.59000000001,Good
+Sep,2024,Uttar Pradesh,District B,Sugarcane,Rabi,25,274,21,122,9,36.6,4861,177912.6,171543.6,Good
+Sep,2024,Uttar Pradesh,District A,Maize,Zaid,8,172,34,32,18,14.21,2263,32157.230000000003,24383.230000000003,Good
+Sep,2024,Bihar,District B,Cotton,Zaid,47,136,30,47,8,116.52,2284,266131.68,246772.68,Moderate
+Sep,2024,Maharashtra,District C,Sugarcane,Zaid,29,38,33,121,5,56.74,3008,170673.92,162003.92,Bad
+Sep,2024,Madhya Pradesh,District B,Sugarcane,Rabi,19,124,39,178,13,34.08,2802,95492.15999999999,85357.15999999999,Moderate
+Sep,2024,Maharashtra,District B,Sugarcane,Zaid,8,152,28,29,16,7.43,2313,17185.59,3151.59,Good
+Sep,2024,Madhya Pradesh,District C,Wheat,Rabi,42,219,27,74,3,89.25,3401,303539.25,291808.25,Good
+Sep,2024,Maharashtra,District A,Sugarcane,Zaid,17,54,30,27,5,32.36,4664,150927.04,136146.04,Bad
+Sep,2024,Uttar Pradesh,District C,Cotton,Rabi,25,188,29,103,14,30.96,2167,67090.32,50278.32000000001,Good
+Oct,2024,Maharashtra,District C,Wheat,Kharif,16,130,35,195,10,22.11,3124,69071.64,60372.64,Moderate
+Oct,2024,Bihar,District C,Maize,Rabi,18,164,39,171,11,42.75,1795,76736.25,57477.25,Good
+Oct,2024,Maharashtra,District B,Cotton,Kharif,44,28,34,167,14,51.44,4409,226798.96,214879.96,Bad
+Oct,2024,Punjab,District A,Sugarcane,Rabi,23,167,29,113,16,27.72,4944,137047.68,129754.68,Good
+Oct,2024,Punjab,District A,Sugarcane,Kharif,22,40,33,20,5,21.44,4763,102118.72,94752.72,Bad
+Oct,2024,Punjab,District C,Sugarcane,Rabi,48,53,33,20,12,110.21,4258,469274.18,449516.18,Bad
+Oct,2024,Bihar,District A,Maize,Kharif,34,214,37,92,14,63.45,4614,292758.3,277348.3,Good
+Oct,2024,Maharashtra,District A,Rice,Zaid,14,245,38,93,11,30.12,1968,59276.16,43735.16,Good
+Oct,2024,Uttar Pradesh,District A,Wheat,Kharif,11,64,27,103,2,23.09,2358,54446.22,46992.22,Bad
+Nov,2024,Punjab,District C,Sugarcane,Zaid,7,258,28,34,4,14.3,3169,45316.700000000004,29211.700000000004,Good
+Nov,2024,Punjab,District B,Maize,Rabi,5,102,36,118,8,12.26,3790,46465.4,31409.4,Moderate
+Nov,2024,Punjab,District B,Wheat,Rabi,10,230,30,72,2,15.93,3206,51071.58,33709.58,Good
+Nov,2024,Bihar,District C,Cotton,Kharif,38,249,31,190,4,55.56,4924,273577.44,255571.44,Good
+Nov,2024,Madhya Pradesh,District A,Rice,Zaid,50,144,23,188,11,68.07,3051,207681.56999999998,190064.56999999998,Moderate
+Nov,2024,Madhya Pradesh,District C,Wheat,Rabi,31,116,40,61,20,60.62,3037,184102.94,174030.94,Moderate
+Nov,2024,Maharashtra,District A,Rice,Zaid,7,159,29,150,4,9.24,4705,43474.200000000004,25479.200000000004,Good
+Nov,2024,Madhya Pradesh,District C,Rice,Kharif,43,294,26,174,20,89.98,3266,293874.68,275709.68,Good
+Nov,2024,Maharashtra,District C,Cotton,Zaid,9,203,26,49,9,14.97,2599,38907.03,22220.03,Good
+Dec,2024,Maharashtra,District B,Sugarcane,Rabi,11,277,24,68,9,22.66,1798,40742.68,23747.68,Good
+Dec,2024,Bihar,District C,Maize,Zaid,7,283,28,159,12,6.21,3550,22045.5,13386.5,Good
+Dec,2024,Madhya Pradesh,District C,Cotton,Kharif,30,204,29,95,6,30.09,4420,132997.8,122937.79999999999,Good
+Dec,2024,Uttar Pradesh,District B,Cotton,Zaid,9,172,29,79,13,21.65,4579,99135.34999999999,81671.34999999999,Good
+Dec,2024,Madhya Pradesh,District B,Cotton,Zaid,26,169,27,96,4,39.18,3078,120596.04,102732.04,Good
+Dec,2024,Maharashtra,District C,Rice,Zaid,10,184,28,67,11,10.63,4001,42530.630000000005,25163.630000000005,Good
+Dec,2024,Bihar,District C,Sugarcane,Zaid,38,199,34,150,20,36.27,2946,106851.42000000001,98056.42000000001,Good
+Dec,2024,Bihar,District B,Maize,Rabi,21,115,40,51,1,31.98,4955,158460.9,150375.9,Moderate
+Dec,2024,Maharashtra,District B,Maize,Kharif,34,80,40,97,4,78.24,4059,317576.16,301297.16,Moderate
